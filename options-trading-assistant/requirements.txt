@@ -1,0 +1,5 @@
+# Market data (free, delayed — fine for learning and paper trading)
+yfinance>=0.2.40
+
+# Optional: AI trade analysis via the Claude API (set ANTHROPIC_API_KEY)
+anthropic>=0.50.0
